@@ -19,3 +19,4 @@
 - `[040]` Verify Level 17 crush-depth ballast recovery timing
 - `[041]` Verify Level 18 multi-oscillator mirror phase alignment
 - `[042]` Verify Level 19 penultimate abyssal gauntlet
+- `[043]` Verify Level 20 deep core finale and climax harmonic resonance
