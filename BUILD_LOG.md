@@ -53,3 +53,4 @@
 - `[074]` Validate removal of G1564 designation from main menu and page title
 - `[075]` Validate bottom-left DEEP OCEAN OPERATIONS telemetry panel
 - `[076]` Validate How To Play modal controls and mechanic diagrams
+- `[077]` Validate fullscreen toggle button state synchronization
