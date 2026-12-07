@@ -6,3 +6,4 @@
 - `[027]` Verify Level 04 dual-receiver optical splitter alignment
 - `[028]` Verify Level 05 energy depletion failure state and restart
 - `[029]` Verify Level 06 abyssal current drift and thrust compensation
+- `[030]` Verify Level 07 moving gimbal mirror oscillation (dx=0, dy=70)
