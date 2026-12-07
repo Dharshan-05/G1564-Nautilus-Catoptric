@@ -54,3 +54,4 @@
 - `[075]` Validate bottom-left DEEP OCEAN OPERATIONS telemetry panel
 - `[076]` Validate How To Play modal controls and mechanic diagrams
 - `[077]` Validate fullscreen toggle button state synchronization
+- `[078]` Audit fixed-timestep physics stability under variable frame rates
