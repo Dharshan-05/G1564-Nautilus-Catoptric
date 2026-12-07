@@ -36,3 +36,4 @@
 - `[057]` Validate maximum bounce depth guard against infinite optical loops
 - `[058]` Validate receiver charge accumulation and decay rate when beam breaks
 - `[059]` Validate dash energy consumption and directional velocity gating
+- `[060]` Validate hull integrity damage flash and screen shake feedback
