@@ -74,3 +74,4 @@
 - `[095]` Verify Playwright Level 20 finale state and campaign completion
 - `[096]` Inspect 1920x1080 main menu visual screenshot
 - `[097]` Inspect 1920x1080 Level 01 gameplay visual screenshot
+- `[098]` Inspect 1280x720 Settings modal visual screenshot
