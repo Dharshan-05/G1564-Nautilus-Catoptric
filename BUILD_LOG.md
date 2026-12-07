@@ -42,3 +42,4 @@
 - `[063]` Validate ESC pause overlay and R instant level restart
 - `[064]` Validate 20-card Level Select lock/unlock and completion badges
 - `[065]` Validate localStorage persistence across browser reloads
+- `[066]` Validate receiver charge percentage dark backing pill legibility
