@@ -3,3 +3,4 @@
 - `[024]` Verify Level 01 single-mirror solar beam calibration
 - `[025]` Verify Level 02 twin-mirror cross-chamber redirection
 - `[026]` Verify Level 03 chamber ballast pressure threshold tuning
+- `[027]` Verify Level 04 dual-receiver optical splitter alignment
