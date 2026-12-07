@@ -14,3 +14,4 @@
 - `[035]` Verify Level 12 alternating receiver charge cadence
 - `[036]` Verify Level 13 deep abyss low-visibility sonar navigation
 - `[037]` Verify Level 14 dual-hazard pinch point mirror placement
+- `[038]` Verify Level 15 high-depth hull stress warning cadence
