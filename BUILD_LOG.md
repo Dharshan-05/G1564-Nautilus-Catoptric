@@ -76,3 +76,4 @@
 - `[097]` Inspect 1920x1080 Level 01 gameplay visual screenshot
 - `[098]` Inspect 1280x720 Settings modal visual screenshot
 - `[099]` Inspect 390x844 mobile portrait HUD visual screenshot
+- `[100]` Confirm clean repository tree and ignore .playwright-mcp artifacts
