@@ -62,3 +62,4 @@
 - `[083]` Audit beam-to-hazard occlusion and shadow casting accuracy
 - `[084]` Audit submarine bounding-circle collision resolution
 - `[085]` Audit level transition state reset completeness
+- `[086]` Audit touch event passive/preventDefault behavior on mobile
