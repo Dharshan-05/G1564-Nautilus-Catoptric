@@ -73,3 +73,4 @@
 - `[094]` Verify Playwright Level 07 moving mirror solvability
 - `[095]` Verify Playwright Level 20 finale state and campaign completion
 - `[096]` Inspect 1920x1080 main menu visual screenshot
+- `[097]` Inspect 1920x1080 Level 01 gameplay visual screenshot
