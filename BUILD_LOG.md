@@ -63,3 +63,4 @@
 - `[084]` Audit submarine bounding-circle collision resolution
 - `[085]` Audit level transition state reset completeness
 - `[086]` Audit touch event passive/preventDefault behavior on mobile
+- `[087]` Audit zero console errors on initial load and menu navigation
