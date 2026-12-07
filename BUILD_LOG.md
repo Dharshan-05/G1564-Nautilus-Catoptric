@@ -16,3 +16,4 @@
 - `[037]` Verify Level 14 dual-hazard pinch point mirror placement
 - `[038]` Verify Level 15 high-depth hull stress warning cadence
 - `[039]` Verify Level 16 synchronized quad-mirror optical loop
+- `[040]` Verify Level 17 crush-depth ballast recovery timing
