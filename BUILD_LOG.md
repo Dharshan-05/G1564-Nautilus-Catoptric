@@ -10,3 +10,4 @@
 - `[031]` Verify Level 08 multi-bounce trench reflection chain
 - `[032]` Verify Level 09 thermal vent hazard avoidance and hull integrity
 - `[033]` Verify Level 10 narrow ruin corridor beam threading
+- `[034]` Verify Level 11 triple-mirror relay under depth pressure
