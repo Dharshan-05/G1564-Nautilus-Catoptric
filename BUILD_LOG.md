@@ -9,3 +9,4 @@
 - `[030]` Verify Level 07 moving gimbal mirror oscillation (dx=0, dy=70)
 - `[031]` Verify Level 08 multi-bounce trench reflection chain
 - `[032]` Verify Level 09 thermal vent hazard avoidance and hull integrity
+- `[033]` Verify Level 10 narrow ruin corridor beam threading
