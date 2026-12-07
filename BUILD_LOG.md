@@ -59,3 +59,4 @@
 - `[080]` Audit particle pool allocation caps for 60fps performance
 - `[081]` Audit audio node disconnection and anti-click gain ramping
 - `[082]` Audit mirror angle normalization within [-180, 180] degrees
+- `[083]` Audit beam-to-hazard occlusion and shadow casting accuracy
