@@ -78,3 +78,4 @@
 - `[099]` Inspect 390x844 mobile portrait HUD visual screenshot
 - `[100]` Confirm clean repository tree and ignore .playwright-mcp artifacts
 - `[101]` Confirm clean page title NAUTILUS CATOPTRIC without prefix
+- `[102]` Confirm zero console and page errors on localhost:8090
