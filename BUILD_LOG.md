@@ -20,3 +20,4 @@
 - `[041]` Verify Level 18 multi-oscillator mirror phase alignment
 - `[042]` Verify Level 19 penultimate abyssal gauntlet
 - `[043]` Verify Level 20 deep core finale and climax harmonic resonance
+- `[044]` Validate 4-bus Web Audio mixer routing into DynamicsCompressorNode
