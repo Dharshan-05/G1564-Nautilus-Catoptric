@@ -37,3 +37,4 @@
 - `[058]` Validate receiver charge accumulation and decay rate when beam breaks
 - `[059]` Validate dash energy consumption and directional velocity gating
 - `[060]` Validate hull integrity damage flash and screen shake feedback
+- `[061]` Validate mirror drag handle hit-testing on desktop mouse and touch
