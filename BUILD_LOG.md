@@ -67,3 +67,4 @@
 - `[088]` Audit zero uncaught page errors across all 20 levels
 - `[089]` Audit zero failed HTTP asset requests on local dev server
 - `[090]` Verify Playwright desktop E2E suite on Chapters I and II
+- `[091]` Verify Playwright desktop E2E suite on Chapters III and IV
