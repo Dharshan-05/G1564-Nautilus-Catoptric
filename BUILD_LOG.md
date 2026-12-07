@@ -8,3 +8,4 @@
 - `[029]` Verify Level 06 abyssal current drift and thrust compensation
 - `[030]` Verify Level 07 moving gimbal mirror oscillation (dx=0, dy=70)
 - `[031]` Verify Level 08 multi-bounce trench reflection chain
+- `[032]` Verify Level 09 thermal vent hazard avoidance and hull integrity
