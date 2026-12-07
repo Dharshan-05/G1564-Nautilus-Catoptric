@@ -38,3 +38,4 @@
 - `[059]` Validate dash energy consumption and directional velocity gating
 - `[060]` Validate hull integrity damage flash and screen shake feedback
 - `[061]` Validate mirror drag handle hit-testing on desktop mouse and touch
+- `[062]` Validate fine mirror rotation shortcuts Q/E and keyboard navigation
