@@ -47,3 +47,4 @@
 - `[068]` Validate mobile virtual joystick clamping and multi-touch responsiveness
 - `[069]` Validate mobile rotate bar visibility and touch precision
 - `[070]` Validate desktop 1920x1080 full-bleed canvas rendering
+- `[071]` Validate desktop 1280x720 HUD and button spacing
