@@ -5,3 +5,4 @@
 - `[026]` Verify Level 03 chamber ballast pressure threshold tuning
 - `[027]` Verify Level 04 dual-receiver optical splitter alignment
 - `[028]` Verify Level 05 energy depletion failure state and restart
+- `[029]` Verify Level 06 abyssal current drift and thrust compensation
