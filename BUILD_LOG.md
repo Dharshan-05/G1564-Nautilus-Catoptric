@@ -40,3 +40,4 @@
 - `[061]` Validate mirror drag handle hit-testing on desktop mouse and touch
 - `[062]` Validate fine mirror rotation shortcuts Q/E and keyboard navigation
 - `[063]` Validate ESC pause overlay and R instant level restart
+- `[064]` Validate 20-card Level Select lock/unlock and completion badges
