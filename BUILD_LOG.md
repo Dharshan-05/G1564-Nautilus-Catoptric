@@ -32,3 +32,4 @@
 - `[053]` Validate AMBIENCE VOLUME slider and OCEAN AMBIENCE toggle in Settings
 - `[054]` Validate SFX and MUSIC master toggles in top-right HUD and Settings
 - `[055]` Validate Web Audio context unlock on first pointer or keydown event
+- `[056]` Validate exact 2D ray-segment intersection against parabolic mirror normals
