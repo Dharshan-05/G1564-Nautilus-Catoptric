@@ -75,3 +75,4 @@
 - `[096]` Inspect 1920x1080 main menu visual screenshot
 - `[097]` Inspect 1920x1080 Level 01 gameplay visual screenshot
 - `[098]` Inspect 1280x720 Settings modal visual screenshot
+- `[099]` Inspect 390x844 mobile portrait HUD visual screenshot
