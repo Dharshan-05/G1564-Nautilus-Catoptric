@@ -35,3 +35,4 @@
 - `[056]` Validate exact 2D ray-segment intersection against parabolic mirror normals
 - `[057]` Validate maximum bounce depth guard against infinite optical loops
 - `[058]` Validate receiver charge accumulation and decay rate when beam breaks
+- `[059]` Validate dash energy consumption and directional velocity gating
