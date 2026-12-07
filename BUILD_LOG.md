@@ -41,3 +41,4 @@
 - `[062]` Validate fine mirror rotation shortcuts Q/E and keyboard navigation
 - `[063]` Validate ESC pause overlay and R instant level restart
 - `[064]` Validate 20-card Level Select lock/unlock and completion badges
+- `[065]` Validate localStorage persistence across browser reloads
