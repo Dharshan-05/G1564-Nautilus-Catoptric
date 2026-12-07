@@ -69,3 +69,4 @@
 - `[090]` Verify Playwright desktop E2E suite on Chapters I and II
 - `[091]` Verify Playwright desktop E2E suite on Chapters III and IV
 - `[092]` Verify Playwright mobile viewport E2E touch controls
+- `[093]` Verify Playwright audio bus initialization and mute persistence
