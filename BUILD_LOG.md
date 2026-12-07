@@ -50,3 +50,4 @@
 - `[071]` Validate desktop 1280x720 HUD and button spacing
 - `[072]` Validate mobile portrait 390x844 responsive layout
 - `[073]` Validate main menu submarine idle hover and beacon glow animation
+- `[074]` Validate removal of G1564 designation from main menu and page title
