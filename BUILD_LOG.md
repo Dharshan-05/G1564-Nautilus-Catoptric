@@ -12,3 +12,4 @@
 - `[033]` Verify Level 10 narrow ruin corridor beam threading
 - `[034]` Verify Level 11 triple-mirror relay under depth pressure
 - `[035]` Verify Level 12 alternating receiver charge cadence
+- `[036]` Verify Level 13 deep abyss low-visibility sonar navigation
