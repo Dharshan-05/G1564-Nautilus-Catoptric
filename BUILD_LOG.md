@@ -23,3 +23,4 @@
 - `[044]` Validate 4-bus Web Audio mixer routing into DynamicsCompressorNode
 - `[045]` Validate 11s brown-noise deep ocean rumble crossfaded buffer
 - `[046]` Validate 13s stereo water current buffer with irrational LFO modulation
+- `[047]` Validate submarine chamber hum and metallic hull pressure creaks
