@@ -58,3 +58,4 @@
 - `[079]` Audit canvas save/restore pairing across all renderer passes
 - `[080]` Audit particle pool allocation caps for 60fps performance
 - `[081]` Audit audio node disconnection and anti-click gain ramping
+- `[082]` Audit mirror angle normalization within [-180, 180] degrees
