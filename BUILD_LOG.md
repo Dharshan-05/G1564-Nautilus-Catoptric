@@ -13,3 +13,4 @@
 - `[034]` Verify Level 11 triple-mirror relay under depth pressure
 - `[035]` Verify Level 12 alternating receiver charge cadence
 - `[036]` Verify Level 13 deep abyss low-visibility sonar navigation
+- `[037]` Verify Level 14 dual-hazard pinch point mirror placement
